@@ -1,7 +1,7 @@
 <script lang="ts">
-    import Card from "$lib/components/Card.svelte";
+    import Card from "#lib/components/Card.svelte";
     import { onMount } from "svelte";
-    // import {bike} from "$lib/bike.svelte";
+    // import {bike} from "#lib/bike.svelte";
 
     type inventoryProperties = Record<string, string | number | boolean>;
     let inputProperties: inventoryProperties = $state({});

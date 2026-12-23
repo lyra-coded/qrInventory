@@ -1,6 +1,6 @@
 <script lang="ts">
-    import Card from "$lib/components/Card.svelte";
-    import TitleRow from "$lib/components/TitleRow.svelte";
+    import Card from "#lib/components/Card.svelte";
+    import TitleRow from "#lib/components/TitleRow.svelte";
 
     let numBikesDonatedToday = 54;
 

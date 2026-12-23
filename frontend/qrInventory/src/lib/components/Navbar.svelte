@@ -1,6 +1,6 @@
 <script>
   import { onMount } from "svelte";
-  import { page } from "$app/stores"
+  import { page } from '$app/state';
 
   let isMobile = $state(true);
   let isMenuOpen = $state(false); // 1. New state variable to track menu toggle
@@ -60,7 +60,10 @@
       {/if}
       {#each menuItems as item}
         <li>
-          <a href={item.href} class="menu-item {$page.url.pathname.startsWith(item.href) ? 'active' : ''}">
+          <a
+            href={item.href}
+            class="menu-item {page.url.pathname.startsWith(item.href) ? 'active' : ''}"
+          >
             <div class="icon-container">
               {#if item.id === 'dashboard'}
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>

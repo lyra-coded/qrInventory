@@ -1,11 +1,11 @@
 <script lang="ts">
-import Grid from '$lib/components/Grid.svelte';
-import Card from '$lib/components/Card.svelte';
-import { mssqlToAgGrid } from '$lib/mssqlToAgGrid';
+import Grid from '#lib/components/Grid.svelte';
+import Card from '#lib/components/Card.svelte';
+import { mssqlToAgGrid } from '#lib/mssqlToAgGrid.ts';
 import { onMount } from 'svelte';
 import { SvelteMap } from 'svelte/reactivity';
 import type { GridApi } from 'ag-grid-community';
-import type { GridData } from '$lib/mssqlToAgGrid';
+import type { GridData } from '#lib/mssqlToAgGrid.ts';
 
     // user data is array of GridDatas, defined by the user type in another array
     let userTypes: Array<string> = ["donor", "users"]

@@ -1,6 +1,6 @@
 <script lang="ts">
   // Import the component using the $lib alias
-  import Navbar from '$lib/components/Navbar.svelte';
+  import Navbar from '#lib/components/Navbar.svelte';
   import { type Snippet } from 'svelte';
 
   let { children }: { children?: Snippet } = $props();

@@ -1,7 +1,7 @@
 <script lang="ts">
-    import Card from "$lib/components/Card.svelte";
-    import TitleRow from "$lib/components/TitleRow.svelte";
-	import Grid from '$lib/components/Grid.svelte';
+    import Card from "#lib/components/Card.svelte";
+    import TitleRow from "#lib/components/TitleRow.svelte";
+	import Grid from '#lib/components/Grid.svelte';
     import { onMount } from "svelte"
 
 
