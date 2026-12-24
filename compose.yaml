@@ -1,0 +1,23 @@
+services:
+  qr-inv:
+    build: .
+    ports:
+      - "${APP_PORT}:3000"
+    environment:
+      - NODE_ENV=production
+      - MY_TEST_ENV=hello
+
+  mssql:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: mssql-server
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: "${MSSQL_SA_PASSWORD:-t3stP@ss}"
+      MSSQL_PID: "Developer" # Options: Developer, Express, Standard, Enterprise
+    ports:
+      - "1433:1433"
+    volumes:
+      - mssql-data:/var/opt/mssql
+
+volumes:
+  mssql-data:
